@@ -1,17 +1,55 @@
 {
   "name": "auto-greetings-system",
-  "description": "Automated greetings system for GitHub repositories with customizable timing and content",
+  "description": "Greet first-time contributors on GitHub issues and pull requests, with customizable timing (delay, quiet hours) and content (templates)",
   "version": "1.0.0",
   "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "github",
+    "contributor-experience",
+    "greetings",
+    "first-time-contributors",
+    "community",
+    "automation",
+    "cli"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "auto-greetings-system": "./dist/cli.js"
+  },
   "scripts": {
     "test": "bun test",
-    "build": "tsc"
+    "build": "tsc",
+    "prepare": "tsc"
   },
   "dependencies": {
     "commander": "^11.1.0"
   },
   "devDependencies": {
-    "bun-types": "^1.0.0",
+    "@types/bun": "^1.1.0",
     "typescript": "^5.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Retsumdk/auto-greetings-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Retsumdk/auto-greetings-system/issues"
+  },
+  "homepage": "https://github.com/Retsumdk/auto-greetings-system#readme",
+  "engines": {
+    "node": ">=18"
   }
 }
